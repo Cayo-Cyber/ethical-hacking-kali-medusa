@@ -114,7 +114,7 @@ Status: SUCCESS
 
 O resultado demonstrou o risco associado à utilização de credenciais conhecidas ou facilmente descobertas.
 
-## ✅ Validação SMB com smbclient
+##  Validação SMB com smbclient
 
 O acesso foi verificado utilizando:
 
